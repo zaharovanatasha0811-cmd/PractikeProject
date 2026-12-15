@@ -1,25 +1,29 @@
-# internet-market
+# FastFoodDelivery
 
-This template should help get you started developing with Vue 3 in Vite.
+В рамках учебной практики по ПМ.05 необходимо разработать веб-сервис доставки еды. Работа объединяет два направления из конкурсного задания компетенции «Веб-технологии» Frontend и Backend
 
-## Recommended IDE Setup
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Используемые технологии
 
-## Recommended Browser Setup
+- vue.js;
+- express;
+- reka-ui;
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Основные возможности по ролям
 
-## Customize configuration
+1. Гость	- Просмотр каталога, регистрация, авторизация
+2. Клиент - Работа с корзиной, оформление и отмена заказа, просмотр своих заказов
+3. Курьер - Просмотр назначенных заказов, перевод заказа в работу и отметка о доставке
+4. Администратор	- Управление товарами и заказами, назначение курьеров, изменение статусов
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## Требования к окружению
 
-## Project Setup
+1. node.js version v22.23.1
+2. Интсрумент npm
+3. Google Chrome, FireFox, Edge, Safari.
+
+
+## Поярдок установления звисимостей
 
 ```sh
 npm install
