@@ -1,0 +1,25 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "This template should help get you started developing with Vue 3 in Vite.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zaharovanatasha0811-cmd/PractikeProject.git"
+  },
+  "author": "MrJodahDWS",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/zaharovanatasha0811-cmd/PractikeProject/issues"
+  },
+  "homepage": "https://github.com/zaharovanatasha0811-cmd/PractikeProject#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
