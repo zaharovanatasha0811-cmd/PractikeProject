@@ -61,7 +61,6 @@ async function initDatabase() {
     );
   `);
 
-  // Заполнение тестовых пользователей (если таблица пуста)
   const usersCount = await db.get('SELECT COUNT(*) as count FROM users');
   if (usersCount.count === 0) {
     const adminPass = await bcrypt.hash('Ed@P@ss1', 10);
@@ -78,20 +77,6 @@ async function initDatabase() {
     console.log('Тестовые пользователи созданы.');
   }
 
-  // Заполнение тестового каталога (если таблица пуста)
-  const productsCount = await db.get('SELECT COUNT(*) as count FROM products');
-  if (productsCount.count === 0) {
-    await db.run(
-      `INSERT INTO products (title, description, price, image_url, is_active) VALUES
-       ('Пицца Маргарита', 'Классическая пицца 30 см с томатным соусом, моцареллой и базиликом', 550, 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600', 1),
-       ('Пицца Пепперони', 'Острая пицца 30 см с колбасками пепперони и тянущимся сыром', 690, 'https://images.unsplash.com/photo-1628840042765-356cda07504e?w=600', 1),
-       ('Сет Филадельфия', '24 шт.: Филадельфия классик, Калифорния, запечённый ролл с лососем', 1250, 'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600', 1),
-       ('Бургер Классический', 'Сочная говяжья котлета, сыр чеддер, маринованные огурцы и фирменный соус', 420, 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600', 1),
-       ('Вок с курицей терияки', 'Лапша удон, куриное филе, овощи и соус терияки', 390, 'https://images.unsplash.com/photo-1552611052-33e04de081de?w=600', 1),
-       ('Сезонный десерт (нет в наличии)', 'Клубничный чизкейк', 310, 'https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600', 0)`
-    );
-    console.log('Тестовые товары добавлены.');
-  }
 
   console.log('База данных успешно инициализирована!');
 }
